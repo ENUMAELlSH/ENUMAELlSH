@@ -12,7 +12,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <a href="https://enumaelish.atabook.org/"><img src="2.png" width="20%" height="30%"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://passportdex.com/enumaelish/"><img src="3.png" width="20%" height="30%">
+<a href="https://utuduranki.carrd.co/"><img src="3.png" width="20%" height="30%">
 </a> <br> <br>
 
 | <code> 𒉈𒂗 𒊕𒈬 𒅎𒄾 </code> <br> |
