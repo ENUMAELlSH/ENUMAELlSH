@@ -4,9 +4,9 @@
     <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316hyekixggoull4cqj4dqt22iea&cover_image=true&theme=natemoo-re&show_offline=no&background_color=121212&border_radius=2&interchange=true&profanity=false&hide_remaster=true&bar_color_cover=false&bar_color=985688" width="40%" height="30%">
     </a> <br> <br>
     
-<img src="kuonji.png" width="25%" height="40%" />
+<img src="mahoyo.gif" width="25%" height="40%" />
     <br> <br>
-<img src="https://komarev.com/ghpvc/?username=llonheart&color=aad4da&style=flat-square&label=+++++ᴡᴀɴᴅᴇʀꜱɴᴀᴛᴄʜ++++++&abrreviated=true" />
+<img src="https://komarev.com/ghpvc/?username=llonheart&color=aad4da&style=flat-square&label=+++++ᑭᒪOY+KIᑕKᔕᕼᗩᗯ++++++&abrreviated=true" />
     <br>
 
 <div align=center>
