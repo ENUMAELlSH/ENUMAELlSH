@@ -1,18 +1,17 @@
 <p align=center>
 <br>
-<img src="mahoyo.gif" width="50%" height="40%" />
+<img src="isarogil.gif" width="50%" height="40%" />
     <br> <br>
-<img src="https://komarev.com/ghpvc/?username=llonheart&color=aad4da&style=flat-square&label=+++++ᑭᒪOY+KIᑕKᔕᕼᗩᗯ++++++&abrreviated=true" />
-    <br>
+<img src="https://komarev.com/ghpvc/?username=llonheart&color=ddb02a&style=plastic&label=+++GATE+OF+BABYLON++++&abrreviated=true" />
 
 <div align=center>
 
 <br>
-<a href="https://enumaduranki.carrd.co/"><img src="1.png" width="20%" height="30%"></a>
+<a href="https://enumaduranki.carrd.co/"><img src="isacarrd.png" width="20%" height="30%"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://enumaelish.atabook.org/"><img src="2.png" width="20%" height="30%"></a>
+<a href="https://enumaelish.atabook.org/"><img src="isatabook.png" width="20%" height="30%"></a>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<a href="https://utuduranki.carrd.co/"><img src="3.png" width="20%" height="30%">
+<a href="https://utuduranki.carrd.co/"><img src="isafriends.png" width="20%" height="30%">
 </a> <br> <br>
 
 | <code> 𒉈𒂗 𒊕𒈬 𒅎𒄾 </code> <br> |
