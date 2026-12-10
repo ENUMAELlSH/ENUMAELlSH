@@ -21,6 +21,6 @@
 <hr>
 <p align=center>
 <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316hyekixggoull4cqj4dqt22iea&cover_image=true&theme=natemoo-re&show_offline=no&background_color=121212&border_radius=2&interchange=true&profanity=false&hide_remaster=true&bar_color_cover=false&bar_color=985688" width="40%" height="30%">
+    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=316hyekixggoull4cqj4dqt22iea&cover_image=true&theme=natemoo-re&show_offline=no&background_color=121212&border_radius=2&interchange=true&profanity=false&hide_remaster=true&bar_color_cover=false&bar_color=ddb02a" width="40%" height="30%">
     </a> <br> <br>
     
